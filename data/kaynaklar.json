@@ -60,8 +60,8 @@
   "son_durum": "HATA: HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.presseportal.de/rss/dienststelle"
  },
  "MVG Betriebsmeldungen (API)": {
-  "bos": 1,
-  "son_durum": "HATA: ConnectionError: HTTPSConnectionPool(host='www.mvg.de', port=443): Max retries exceeded with url: /api/bgw-pt/v3/m"
+  "bos": 0,
+  "son_durum": "40 item"
  },
  "NINA uyarılar — München Stadt (API)": {
   "bos": 3,
